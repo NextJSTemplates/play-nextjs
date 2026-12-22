@@ -84,6 +84,12 @@ For a wider range of options, feel free to browse our collection of [Next.js Tem
 
 ### Update Log
 
+**22 December 2026** - v2.2.3
+
+- Updated Next.js to 16.5.3 and React to 19.3.1
+- Updated Tailwind CSS, TypeScript 6, ESLint 9, Stripe, and other dependencies
+- Fixed `useEffect` return type in `ScrollUp` component
+
 **03 December 2025** - v2.2.2
 
 - Upgraded to Next.js 16
